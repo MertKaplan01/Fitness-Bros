@@ -343,4 +343,4 @@ fitness_bros/
 
 - **Akın Menge**
 - **Sultan Kayı**
-- **Mert Kaplan**
+- **Mustafa Mert Kaplan**
